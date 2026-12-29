@@ -88,6 +88,11 @@ Písmeno d) definuje dátum splatnosti ako posledný deň, keď dlžník môže 
 
 Príklad: Štát predal nepotrebný služobný automobil a kupujúci neuhradil kúpnu cenu splatnú 31. marca. Ide o súkromnú pohľadávku štátu, ktorá sa 1. apríla stáva splatnou pohľadávkou; konsolidáciu môže správca iniciovať až po dvoch rokoch od dátumu splatnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/19/2025](https://obcan.justice.sk/content/public/item/9831d942-bda3-4c3a-bb84-71ac40075a62) — 16. 6. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-19-2025.md)
+  > „Pohľadávka, ktorá poskytnutím služby v tomto prípade vznikla, teda nebola pohľadávkou štátu, ako to tvrdí dovolateľ, ale pohľadávkou žalobkyne a nebola ani príjmom štátneho rozpočtu, ale vlastným príjmom žalobkyne za poskytnuté služby, ktoré nie sú hradené štátom, ale osobou, ktorej tieto služby boli poskytnuté. Uplatnená pohľadávka nespĺňa kritériá pohľadávky štátu v zmysle § 2 zákona č. 374/2014 Z. z. Výška úhrady za predmetnú službu je síce stanovená zákonom č. 577/2004 Z. z., avšak samotný nárok na jej zaplatenie žalobkyni nevznikol zo zákona a ani na základe zákona, ale poskytnutím danej služby žalovanému v dôsledku reálneho kontraktu, ktorý vznikol prijatím a poskytnutím služby.“
+
 ### § 3 — Správa pohľadávok štátu
 
 **Znenie predpisu:**
@@ -319,6 +324,17 @@ Odsek 5 umožňuje rozhodnutie zrušiť do jedného roka od jeho platnosti, ak s
 Trvalé upustenie má ďalšie dôsledky: vylučuje konsolidáciu [§ 14 ods. 4 písm. b)] a správca tak nemusí postupovať podľa § 16 ods. 5. Porušenie odseku 1 je sankcionované podľa § 20 ods. 2 písm. a), porušenie odseku 3 podľa písm. b).
 
 Príklad: Exekúcia proti dlžníkovi bola zastavená pre nemajetnosť a správca nemá informácie o žiadnom majetku. Pri pohľadávke 1 200 eur môže vydať rozhodnutie o trvalom upustení bez súhlasu ministerstva financií; ak dlžník do roka nezaplatí a rozhodnutie nebude zrušené, pohľadávka zanikne.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžfk/77/2020](https://obcan.justice.sk/content/public/item/f992c110-3a99-4a67-971f-651973c638b3) — 28. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžfk-77-2020.md)
+  > „Požiadavku trvalého upustenia od vymáhania pohľadávky je podľa kasačného súdu potrebné vnímať v kontexte existencie úpravy inštitútu rozhodnutia o trvalom upustení od vymáhania pohľadávky štátu podľa § 9 zákona č. 374/2014 Z. z. o pohľadávkach štátu a o zmene a doplnení niektorých zákonov (ďalej len „zákon o pohľadávkach štátu“). V nadväznosti na to by príslušné orgány mali na dlžníka, voči ktorému evidujú nevymáhateľnú pohľadávku podľa § 166b ods. 1 zákona o konkurze hľadieť (a voči nemu postupovať tak), ako by hľadeli na osobu, voči ktorej sa pohľadávka štátu premlčala alebo je zrejmé, že jej vymáhanie bude neúspešné alebo nehospodárne (§ 9 ods. 1 písm. a) až c) zákona o pohľadávkach štátu).“
+  >
+  > „Vyššie uvedené úvahy a vecná súvislosť s účelom trvalého upustenia od vymáhania pohľadávky vedú kasačný súd k záveru, že § 166e ods. 4 zákona o konkurze vyžaduje od orgánov verejnej moci (vrátane sťažovateľa a prvostupňového orgánu), aby k žalobcovi (prípadne inému dlžníkovi ) vo vzťahu k nevymáhateľnej pohľadávke pristupovali tak, že do budúcna upustia od všetkých aktívnych úkonov smerujúcich k jej vymoženiu.“
+- *NSS SR* [4Svk/30/2024](https://obcan.justice.sk/content/public/item/bde7e16e-770e-4e6b-9ffa-6dbd0031b182) — 24. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-30-2024.md)
+  > „Žalovaný preto následne správne pristúpil k vydaniu rozhodnutia o trvalom upustení od vymáhania pohľadávky štátu formou záznamu, a to v zmysle § 9 ods.1 písm. c) zákona č. 374/2014 Z. z. Zároveň je nutné podotknúť, že podľa § 9 ods. 2 sa na vydanie rozhodnutia o trvalom upustení od vymáhania pohľadávky štátu nevzťahuje všeobecný predpis o správnom konaní, pričom toto rozhodnutie nie je preskúmateľné ani správnym súdom a dlžník (v tomto prípade sťažovateľka) sa o upustení od vymáhania pohľadávky ani neupovedomuje.“
+  >
+  > „Na základe vyššie uvedených skutočností možno konštatovať, že žalovaný postupoval presne v intenciách predmetného zákona č. 374/2014 Z. z. a administratívne konanie v zmysle zákona ukončil.“
 
 ### § 10 — Odpustenie dlhu
 
